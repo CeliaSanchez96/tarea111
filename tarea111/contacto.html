@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Entre Páginas | Contacto</title>
+</head>
+<body bgcolor="#FFF4DF" text="#2D2824" link="#244B39" vlink="#663C57">
+
+    <h1>📖 Entre Páginas</h1>
+
+    <hr color="#406A52">
+    <p>
+        <a href="index.html">Inicio</a> |
+        <a href="conocenos.html">Sobre nosotros</a> |
+        <a href="servicios.html">Servicios</a> |
+        <a href="productos.html">Productos</a> |
+        <strong>Contacto</strong>
+    </p>
+    <hr color="#406A52">
+
+    <h2>Contacto</h2>
+
+    <table width="100%" cellpadding="14" cellspacing="0">
+        <tr bgcolor="#D4E6D6">
+            <td>
+                <h3>Datos de la librería</h3>
+                <p>
+                    <strong>Ubicación:</strong> Albacete<br>
+                    <strong>Correo de ejemplo:</strong>
+                    <a href="mailto:entrepaginas@gmail.com">entrepaginas@gmail.com</a><br>
+                    <strong>Teléfono:</strong> 967 000 000 
+                </p>
+            </td>
+        </tr>
+        <tr bgcolor="#F3CBB8">
+            <td>
+                <h3>Formulario de contacto</h3> 
+
+                <form action="contacto.html#aviso" method="get">
+                    <p>
+                        <label for="nombre">Nombre</label><br>
+                        <input type="text" id="nombre" required>
+                    </p>
+
+                    <p>
+                        <label for="correo">Correo electrónico</label><br>
+                        <input type="email" id="correo" required>
+                    </p>
+
+                    <p>
+                        <label for="motivo">Motivo de la consulta</label><br>
+                        <select id="motivo" required>
+                            <option value="">Selecciona un motivo</option>
+                            <option value="reserva">Reserva de un libro</option>
+                            <option value="club">Club de lectura</option>
+                            <option value="recomendacion">Recomendación</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="mensaje">Mensaje</label><br>
+                        <textarea id="mensaje" rows="5" cols="28" required></textarea>
+                    </p>
+
+                    <button type="submit">Revisar consulta</button>
+                </form>
+
+                
+            </td>
+        </tr>
+    </table>
+
+    <hr color="#406A52">
+    <p><a href="index.html">Volver al inicio</a></p>
+
+</body>
+</html>
